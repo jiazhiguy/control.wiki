@@ -1,1 +1,1 @@
-[Installation](https://github.com/jiazhiguy/)
+[Installation](https://github.com/jiazhiguy/control)
